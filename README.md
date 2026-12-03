@@ -4,7 +4,7 @@ This project is a small, defensible retrieval-augmented generation pipeline over
 
 ## Corpus
 
-Option A is used, but narrowed to the Cobblestone Energy story: public European power and gas market documents from ENTSO-E and ACER.
+The corpus is five public European power and gas market documents from ENTSO-E and ACER.
 
 - ENTSO-E Summer Outlook 2026
 - ENTSO-E Winter Outlook 2025-2026
